@@ -33,8 +33,11 @@
 		},
 		{
 			"label": "U_BLOCOSDECODIGO"
+		},
+		{
+			"label": "sigacfg"
 		}
 	],
-	"lastProgramExecuted": "U_ARRAYBASICOREV",
+	"lastProgramExecuted": "<cancel>",
 	"lastProgramArguments": []
 }

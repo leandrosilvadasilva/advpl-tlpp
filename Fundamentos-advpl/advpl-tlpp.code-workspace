@@ -6,6 +6,41 @@
 	],
 	"settings": {
 		"totvsLanguageServer.welcomePage": false,
-		"totvsLanguageServer.editor.linter.includes": "C:\\TOTVS\\Protheus\\Protheus\\include;C:\\TOTVS\\Includes"
+		"totvsLanguageServer.editor.linter.includes": "C:\\TOTVS\\Protheus\\Protheus\\include;C:\\TOTVS\\Includes",
+		"workbench.colorCustomizations": {
+			"activityBar.activeBackground": "#33e2ff",
+			"activityBar.activeBorder": "#15202b",
+			"activityBar.background": "#33e2ff",
+			"activityBar.foreground": "#15202b",
+			"activityBar.inactiveForeground": "#15202b99",
+			"activityBarBadge.background": "#ff20df",
+			"activityBarBadge.foreground": "#e7e7e7",
+			"activityBarTop.activeBackground": "#33e2ff",
+			"activityBarTop.activeBorder": "#15202b",
+			"activityBarTop.background": "#33e2ff",
+			"activityBarTop.foreground": "#15202b",
+			"activityBarTop.inactiveForeground": "#15202b99",
+			"commandCenter.border": "#15202b99",
+			"commandCenter.foreground": "#15202b",
+			"editorGroup.border": "#33e2ff",
+			"panel.border": "#33e2ff",
+			"sash.hoverBorder": "#33e2ff",
+			"sideBar.border": "#33e2ff",
+			"statusBar.background": "#00dbff",
+			"statusBar.debuggingBackground": "#ff2400",
+			"statusBar.debuggingForeground": "#e7e7e7",
+			"statusBar.foreground": "#15202b",
+			"statusBar.inactiveBackground": "#00dbff",
+			"statusBarItem.hoverBackground": "#00afcc",
+			"statusBarItem.remoteBackground": "#ff00db",
+			"statusBarItem.remoteForeground": "#15202b",
+			"tab.activeBorder": "#33e2ff",
+			"titleBar.activeBackground": "#00dbff",
+			"titleBar.activeForeground": "#15202b",
+			"titleBar.inactiveBackground": "#00dbff99",
+			"titleBar.inactiveForeground": "#15202b99"
+		},
+		"peacock.color": "#00DBFF",
+		"totvsLanguageServer.web.open.external": true
 	}
 }
